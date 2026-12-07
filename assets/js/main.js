@@ -6,12 +6,12 @@
 
 const SITE = {
   email: "contact@smod.ma",          // [À compléter] adresse réelle
-  phone: "+212 5 00 00 00 00",       // [À compléter]
-  address: "Siège : [À compléter], Maroc",
-  social: {
-    facebook: "#",
-    linkedin: "#",
-    youtube: "#",
+  phone: "",                         // [À compléter] ex. "+212 5 22 00 00 00" — vide = masqué
+  address: "",                       // [À compléter] ex. "Siège : ..., Casablanca" — vide = masqué
+  social: {                          // laisser "" pour masquer un réseau
+    facebook: "",
+    linkedin: "",
+    youtube: "",
   },
 };
 
@@ -69,6 +69,14 @@ function renderHeader() {
   </header>`;
 }
 
+function socialLinks() {
+  const names = { facebook: "Facebook", linkedin: "LinkedIn", youtube: "YouTube" };
+  const links = Object.entries(SITE.social)
+    .filter(([, url]) => url)
+    .map(([k, url]) => `<a href="${url}" target="_blank" rel="noopener">${names[k]}</a>`);
+  return links.length ? `<li style="margin-top:.8rem">${links.join(" · ")}</li>` : "";
+}
+
 function renderFooter() {
   const year = new Date().getFullYear();
   return `
@@ -100,14 +108,10 @@ function renderFooter() {
         <div>
           <h4>Contact</h4>
           <ul>
-            <li>${SITE.address}</li>
+            ${SITE.address ? `<li>${SITE.address}</li>` : ""}
             <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
-            <li>${SITE.phone}</li>
-            <li style="margin-top:.8rem">
-              <a href="${SITE.social.facebook}">Facebook</a> ·
-              <a href="${SITE.social.linkedin}">LinkedIn</a> ·
-              <a href="${SITE.social.youtube}">YouTube</a>
-            </li>
+            ${SITE.phone ? `<li>${SITE.phone}</li>` : ""}
+            ${socialLinks()}
           </ul>
         </div>
       </div>
@@ -178,6 +182,10 @@ function initMailForms() {
     });
   });
 }
+
+/* ?brouillon dans l'URL : afficher les éléments [À compléter] (mémorisé pour la session) */
+if (new URLSearchParams(location.search).has("brouillon")) sessionStorage.setItem("smod-brouillon", "1");
+if (sessionStorage.getItem("smod-brouillon")) document.documentElement.classList.add("show-todo");
 
 document.getElementById("site-header").innerHTML = renderHeader();
 document.getElementById("site-footer").innerHTML = renderFooter();

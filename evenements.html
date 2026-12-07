@@ -30,7 +30,9 @@
           <h2>Congrès national de la SMOD</h2>
           <p>Chaque année, le congrès réunit les acteurs de l'oncologie digestive autour de conférences d'experts,
           de tables rondes, de sessions de cas cliniques en format RCP et de communications libres.</p>
-          <table>
+          <p class="if-pending"><strong>Les dates et le lieu de la prochaine édition seront annoncés prochainement.</strong>
+          Pré-inscrivez-vous ci-dessous pour être informé(e) en priorité.</p>
+          <table data-pending>
             <tr><th>Dates</th><td><span class="todo">[À compléter]</span></td></tr>
             <tr><th>Lieu</th><td><span class="todo">[Ville, lieu]</span></td></tr>
             <tr><th>Date limite des résumés</th><td><span class="todo">[À compléter]</span></td></tr>
@@ -38,10 +40,10 @@
           </table>
           <p class="mt-2">
             <a class="btn btn-primary" href="#inscription">S'inscrire</a>
-            <a class="btn btn-outline-dark" href="#">Programme (PDF)</a>
+            <a class="btn btn-outline-dark" href="#" data-pending>Programme (PDF)</a>
           </p>
         </div>
-        <div class="card" style="background:var(--navy);color:#fff;border:0">
+        <div class="card" style="background:var(--navy);color:#fff;border:0" data-pending>
           <h3 style="color:#fff">Compte à rebours</h3>
           <div class="countdown" data-date="2027-05-14T09:00:00"></div>
           <p style="color:#cfd9e3">Soumettez vos travaux : communications orales, posters et vidéos chirurgicales.
@@ -51,7 +53,7 @@
       </div>
     </section>
 
-    <section class="section-soft">
+    <section class="section-soft" data-pending>
       <div class="container">
         <div class="section-head"><span class="eyebrow">Agenda</span><h2>Événements à venir</h2></div>
         <div class="event-row">
@@ -104,7 +106,7 @@
       </div>
     </section>
 
-    <section class="section-soft">
+    <section class="section-soft" data-pending>
       <div class="container">
         <div class="section-head"><span class="eyebrow">Archives</span><h2>Éditions précédentes</h2></div>
         <table>

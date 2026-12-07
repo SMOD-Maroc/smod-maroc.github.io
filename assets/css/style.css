@@ -303,3 +303,19 @@ textarea { min-height: 140px; resize: vertical; }
 .mt-2 { margin-top: 2rem; }
 .center { text-align: center; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* ---------- Contenu en attente ----------
+   Par défaut, les éléments [À compléter] (.todo) et les blocs qui en dépendent
+   ([data-pending]) sont masqués ; des messages de remplacement (.if-pending) s'affichent.
+   Ajouter ?brouillon à l'URL pour tout voir (ex. index.html?brouillon). */
+.todo, [data-pending] { display: none !important; }
+.show-todo .todo { display: inline !important; }
+.show-todo [data-pending] { display: revert !important; }
+.show-todo .countdown[data-pending] { display: flex !important; }
+.show-todo .if-pending { display: none !important; }
+.show-todo body::before {
+  content: "MODE BROUILLON — éléments [À compléter] visibles";
+  position: fixed; bottom: 12px; left: 12px; z-index: 999;
+  background: #7a5a00; color: #fff; font-size: .8rem; font-weight: 700;
+  padding: .4rem .8rem; border-radius: 6px;
+}

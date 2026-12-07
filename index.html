@@ -33,13 +33,14 @@
         <aside class="event-card" aria-label="Prochain congrès">
           <span class="eyebrow">Prochain rendez-vous</span>
           <h3>Congrès national de la SMOD <span class="todo">[édition à compléter]</span></h3>
-          <div class="countdown" data-date="2027-05-14T09:00:00"></div>
+          <div class="countdown" data-date="2027-05-14T09:00:00" data-pending></div>
+          <p class="if-pending" style="color:#d7e3ee">Les dates et le lieu de la prochaine édition seront annoncés prochainement.</p>
           <dl>
-            <dt>Dates</dt><dd><span class="todo">[À compléter]</span></dd>
-            <dt>Lieu</dt><dd><span class="todo">[Ville, hôtel]</span></dd>
-            <dt>Thème</dt><dd>Prise en charge multidisciplinaire des cancers colorectaux</dd>
+            <dt data-pending>Dates</dt><dd data-pending><span class="todo">[À compléter]</span></dd>
+            <dt data-pending>Lieu</dt><dd data-pending><span class="todo">[Ville, hôtel]</span></dd>
+            <dt data-pending>Thème</dt><dd data-pending>Prise en charge multidisciplinaire des cancers colorectaux</dd>
           </dl>
-          <a class="btn btn-gold" href="evenements.html#congres">Programme & inscription</a>
+          <a class="btn btn-gold" href="evenements.html#inscription">Me tenir informé(e)</a>
         </aside>
       </div>
     </section>
@@ -79,7 +80,7 @@
     </section>
 
     <!-- STATS -->
-    <div class="stats">
+    <div class="stats" data-pending>
       <div class="container grid grid-4">
         <div class="stat"><b><span class="todo" style="font-size:1rem">[XXX]</span></b><span>membres actifs</span></div>
         <div class="stat"><b><span class="todo" style="font-size:1rem">[XX]</span></b><span>congrès nationaux organisés</span></div>
@@ -89,7 +90,7 @@
     </div>
 
     <!-- ACTUALITÉS -->
-    <section class="section-soft">
+    <section class="section-soft" data-pending>
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Actualités</span>
@@ -159,7 +160,7 @@
     </section>
 
     <!-- PARTENAIRES -->
-    <section class="section-soft">
+    <section class="section-soft" data-pending>
       <div class="container">
         <div class="section-head center"><span class="eyebrow">Ils nous soutiennent</span><h2>Partenaires</h2></div>
         <div class="partners">
