@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adhésion — SMOD</title>
+  <meta name="description" content="Devenez membre de la Société Marocaine d'Oncologie Digestive : avantages, cotisation et formulaire d'adhésion.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="adhesion">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a> / Adhésion</div>
+        <h1>Adhésion</h1>
+        <p>Rejoignez la SMOD et participez à l'amélioration de la prise en charge des cancers digestifs au Maroc.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Avantages</span><h2>Pourquoi adhérer ?</h2></div>
+        <div class="grid grid-3">
+          <div class="card"><h3>Tarifs préférentiels</h3><p>Réduction sur les inscriptions au congrès national et aux ateliers.</p></div>
+          <div class="card"><h3>Accès aux ressources</h3><p>Référentiels, diaporamas des congrès et webinaires en replay.</p></div>
+          <div class="card"><h3>Vie de la société</h3><p>Droit de vote en assemblée générale, participation aux groupes de travail.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Cotisation</span><h2>Cotisation annuelle</h2></div>
+        <table>
+          <thead><tr><th>Catégorie</th><th>Montant</th></tr></thead>
+          <tbody>
+            <tr><td>Membre titulaire (spécialiste)</td><td><span class="todo">[XXX] MAD</span></td></tr>
+            <tr><td>Résident / interne</td><td><span class="todo">[XXX] MAD</span></td></tr>
+            <tr><td>Paramédical</td><td><span class="todo">[XXX] MAD</span></td></tr>
+          </tbody>
+        </table>
+        <p class="form-note mt-2">Règlement par virement bancaire — RIB communiqué par le secrétariat après réception du formulaire.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container" style="max-width:760px">
+        <div class="section-head"><span class="eyebrow">Formulaire</span><h2>Demande d'adhésion</h2></div>
+        <form data-mailto data-subject="Demande d'adhésion SMOD">
+          <div class="form-row">
+            <div class="field"><label for="a-nom">Nom</label><input id="a-nom" name="Nom" required></div>
+            <div class="field"><label for="a-prenom">Prénom</label><input id="a-prenom" name="Prénom" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="a-email">E-mail</label><input id="a-email" name="Email" type="email" required></div>
+            <div class="field"><label for="a-tel">Téléphone</label><input id="a-tel" name="Téléphone" type="tel"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="a-spec">Spécialité</label><input id="a-spec" name="Spécialité" required></div>
+            <div class="field"><label for="a-cat">Catégorie</label>
+              <select id="a-cat" name="Catégorie"><option>Membre titulaire</option><option>Résident / interne</option><option>Paramédical</option></select></div>
+          </div>
+          <div class="field"><label for="a-etab">Établissement / ville</label><input id="a-etab" name="Établissement"></div>
+          <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

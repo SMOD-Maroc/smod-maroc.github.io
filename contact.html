@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — SMOD</title>
+  <meta name="description" content="Contacter le secrétariat de la Société Marocaine d'Oncologie Digestive.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a> / Contact</div>
+        <h1>Contact</h1>
+        <p>Une question, un partenariat, une proposition de collaboration ? Écrivez-nous.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container grid grid-2" style="gap:3rem;align-items:start">
+        <div>
+          <h2>Secrétariat de la SMOD</h2>
+          <p><strong>Adresse :</strong> <span class="todo">[À compléter]</span></p>
+          <p><strong>E-mail :</strong> <a href="mailto:contact@smod.ma">contact@smod.ma</a> <span class="todo">[à vérifier]</span></p>
+          <p><strong>Téléphone :</strong> <span class="todo">[À compléter]</span></p>
+          <p class="form-note">Pour les partenariats industriels et le sponsoring du congrès, précisez-le dans l'objet de votre message.</p>
+        </div>
+        <form data-mailto data-subject="Contact site SMOD" class="card">
+          <div class="form-row">
+            <div class="field"><label for="c-nom">Nom</label><input id="c-nom" name="Nom" required></div>
+            <div class="field"><label for="c-email">E-mail</label><input id="c-email" name="Email" type="email" required></div>
+          </div>
+          <div class="field"><label for="c-objet">Objet</label>
+            <select id="c-objet" name="Objet"><option>Question générale</option><option>Congrès</option><option>Adhésion</option><option>Partenariat / sponsoring</option></select></div>
+          <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="Message" required></textarea></div>
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+          <p class="form-note" style="margin-top:.8rem">Ce formulaire ne s'adresse pas aux demandes médicales personnelles.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

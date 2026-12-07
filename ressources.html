@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ressources — SMOD</title>
+  <meta name="description" content="Référentiels, fiches RCP, présentations et publications de la SMOD pour les professionnels de santé.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="ressources">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a> / Ressources</div>
+        <h1>Ressources</h1>
+        <p>Référentiels, outils pour les RCP, présentations et publications, destinés aux professionnels de santé.</p>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="filters" role="toolbar" aria-label="Filtrer les ressources">
+          <button class="active" data-filter="all">Tout</button>
+          <button data-filter="ref">Référentiels</button>
+          <button data-filter="rcp">Outils RCP</button>
+          <button data-filter="pres">Présentations</button>
+          <button data-filter="pub">Publications</button>
+        </div>
+        <div class="grid grid-2">
+          <div class="card resource" data-cat="ref">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">Référentiel</span><h3>Cancer colorectal</h3><p>Dépistage, bilan, traitement chirurgical, néoadjuvant et métastatique.</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+          <div class="card resource" data-cat="ref">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">Référentiel</span><h3>Cancer de l'estomac</h3><p>Stratégie périopératoire, chirurgie, maladie avancée.</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+          <div class="card resource" data-cat="ref">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">Référentiel</span><h3>Carcinome hépatocellulaire</h3><p>Surveillance des patients à risque, BCLC, traitements locorégionaux et systémiques.</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+          <div class="card resource" data-cat="ref">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">Référentiel</span><h3>Cancer du pancréas</h3><p>Résécabilité, chirurgie, traitements adjuvants et palliatifs.</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+          <div class="card resource" data-cat="rcp">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">RCP</span><h3>Fiche RCP oncologie digestive</h3><p>Modèle de fiche standardisée pour les réunions de concertation pluridisciplinaire.</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+          <div class="card resource" data-cat="rcp">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">RCP</span><h3>Compte rendu anatomopathologique</h3><p>Données minimales pour les pièces opératoires digestives.</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+          <div class="card resource" data-cat="pres">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">Présentation</span><h3>Diaporamas du dernier congrès</h3><p>Présentations des orateurs (accès membres).</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+          <div class="card resource" data-cat="pub">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></div>
+            <div><span class="tag">Publication</span><h3>Travaux des membres</h3><p>Sélection de publications de membres de la SMOD.</p><a class="more" href="#">Télécharger (PDF)</a></div>
+          </div>
+        </div>
+        <p class="form-note mt-2">Les documents sont fournis à titre informatif pour les professionnels de santé
+        et ne se substituent pas au jugement clinique. Placez vos PDF dans le dossier <code>docs/</code> du dépôt
+        et mettez à jour les liens.</p>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Liens utiles</span><h2>Sociétés et ressources de référence</h2></div>
+        <div class="grid grid-3">
+          <a class="card" href="https://www.esmo.org/guidelines" target="_blank" rel="noopener"><h3>ESMO Guidelines</h3><p>Recommandations européennes en oncologie médicale.</p></a>
+          <a class="card" href="https://www.tncd.org" target="_blank" rel="noopener"><h3>TNCD</h3><p>Thésaurus National de Cancérologie Digestive (France).</p></a>
+          <a class="card" href="https://www.nccn.org/guidelines" target="_blank" rel="noopener"><h3>NCCN Guidelines</h3><p>Recommandations américaines par localisation.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

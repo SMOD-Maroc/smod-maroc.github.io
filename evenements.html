@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Congrès & Événements — SMOD</title>
+  <meta name="description" content="Agenda de la SMOD : congrès national, journées thématiques, ateliers et webinaires en oncologie digestive.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="evenements">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Accueil</a> / Congrès & Événements</div>
+        <h1>Congrès & Événements</h1>
+        <p>Congrès national, journées thématiques, ateliers pratiques et webinaires.</p>
+      </div>
+    </div>
+
+    <section id="congres">
+      <div class="container grid grid-2" style="gap:3rem;align-items:center">
+        <div>
+          <span class="eyebrow">Événement phare</span>
+          <h2>Congrès national de la SMOD</h2>
+          <p>Chaque année, le congrès réunit les acteurs de l'oncologie digestive autour de conférences d'experts,
+          de tables rondes, de sessions de cas cliniques en format RCP et de communications libres.</p>
+          <table>
+            <tr><th>Dates</th><td><span class="todo">[À compléter]</span></td></tr>
+            <tr><th>Lieu</th><td><span class="todo">[Ville, lieu]</span></td></tr>
+            <tr><th>Date limite des résumés</th><td><span class="todo">[À compléter]</span></td></tr>
+            <tr><th>Accréditation</th><td>FMC — <span class="todo">[nombre de crédits]</span></td></tr>
+          </table>
+          <p class="mt-2">
+            <a class="btn btn-primary" href="#inscription">S'inscrire</a>
+            <a class="btn btn-outline-dark" href="#">Programme (PDF)</a>
+          </p>
+        </div>
+        <div class="card" style="background:var(--navy);color:#fff;border:0">
+          <h3 style="color:#fff">Compte à rebours</h3>
+          <div class="countdown" data-date="2027-05-14T09:00:00"></div>
+          <p style="color:#cfd9e3">Soumettez vos travaux : communications orales, posters et vidéos chirurgicales.
+          Un prix récompense les meilleures communications des jeunes.</p>
+          <a class="btn btn-gold" href="#">Soumettre un résumé</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Agenda</span><h2>Événements à venir</h2></div>
+        <div class="event-row">
+          <div class="event-date"><b>15</b><span>Janv. 2027</span></div>
+          <div><span class="tag">Webinaire</span><h3>Immunothérapie dans les cancers digestifs : où en est-on ?</h3><p>En ligne · 19h00</p></div>
+          <a class="btn btn-outline-dark" href="#">Je m'inscris</a>
+        </div>
+        <div class="event-row">
+          <div class="event-date"><b>20</b><span>Févr. 2027</span></div>
+          <div><span class="tag gold">Atelier</span><h3>Atelier pratique : lecture de l'IRM rectale</h3><p><span class="todo">[Ville]</span> · places limitées</p></div>
+          <a class="btn btn-outline-dark" href="#">Je m'inscris</a>
+        </div>
+        <div class="event-row">
+          <div class="event-date"><b>Mars</b><span>2027</span></div>
+          <div><span class="tag red">Sensibilisation</span><h3>Mars Bleu — dépistage du cancer colorectal</h3><p>Actions grand public dans plusieurs villes</p></div>
+          <a class="btn btn-outline-dark" href="patients.html">Infos</a>
+        </div>
+        <div class="event-row">
+          <div class="event-date"><b>14</b><span>Mai 2027</span></div>
+          <div><span class="tag">Congrès</span><h3>Congrès national de la SMOD</h3><p><span class="todo">[Ville]</span></p></div>
+          <a class="btn btn-primary" href="#congres">Détails</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscription">
+      <div class="container" style="max-width:760px">
+        <div class="section-head"><span class="eyebrow">Inscription</span><h2>Pré-inscription au congrès</h2>
+        <p>Remplissez ce formulaire, le secrétariat vous recontactera pour finaliser l'inscription.</p></div>
+        <form data-mailto data-subject="Pré-inscription congrès SMOD">
+          <div class="form-row">
+            <div class="field"><label for="nom">Nom</label><input id="nom" name="Nom" required></div>
+            <div class="field"><label for="prenom">Prénom</label><input id="prenom" name="Prénom" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="email">E-mail</label><input id="email" name="Email" type="email" required></div>
+            <div class="field"><label for="tel">Téléphone</label><input id="tel" name="Téléphone" type="tel"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="spec">Spécialité</label>
+              <select id="spec" name="Spécialité">
+                <option>Gastro-entérologie</option><option>Chirurgie digestive</option><option>Oncologie médicale</option>
+                <option>Radiothérapie</option><option>Radiologie</option><option>Anatomie pathologique</option><option>Autre</option>
+              </select></div>
+            <div class="field"><label for="statut">Statut</label>
+              <select id="statut" name="Statut"><option>Membre SMOD</option><option>Non-membre</option><option>Résident / interne</option><option>Industrie</option></select></div>
+          </div>
+          <button class="btn btn-primary" type="submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Archives</span><h2>Éditions précédentes</h2></div>
+        <table>
+          <thead><tr><th>Édition</th><th>Année</th><th>Lieu</th><th>Thème</th></tr></thead>
+          <tbody>
+            <tr><td><span class="todo">[n°]</span></td><td><span class="todo">[année]</span></td><td><span class="todo">[ville]</span></td><td><span class="todo">[thème]</span></td></tr>
+            <tr><td><span class="todo">[n°]</span></td><td><span class="todo">[année]</span></td><td><span class="todo">[ville]</span></td><td><span class="todo">[thème]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
